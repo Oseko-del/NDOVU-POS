@@ -1,0 +1,2 @@
+{"username":"superadmin","password":"$2b$10$LRWk1ehNRi5R0c.t2QdGCORp.PSYI/7rVYktd2P3RPzCxcHyGCXGG","role":"admin","_id":"8jLXAyJXP0iXYmIN","createdAt":{"$$date":1777466550887},"updatedAt":{"$$date":1777466550887}}
+{"username":"admin","password":"$2b$10$ZfVX484GovGGH43PA.J2V.bboTE5yRRHT0iMDwBaTyeJC5jB1bAfa","role":"admin","_id":"iYq46MBBiL9nugEg","createdAt":{"$$date":1767882695240},"updatedAt":{"$$date":1767882695240}}

@@ -1,0 +1,4 @@
+{"name":"mark","phone":"09887654321","active":1,"_id":"9203l6aGd3ZjRCDS","createdAt":{"$$date":1767942231067},"updatedAt":{"$$date":1767942231067}}
+{"name":"Jane Smith","phone":"0798765432","active":1,"_id":"K8xrvO86mihFN0gX","createdAt":{"$$date":1767213958191},"updatedAt":{"$$date":1767213958191}}
+{"name":"kane","phone":"1234567","active":1,"_id":"fpxEhiyNp8WyvdmC","createdAt":{"$$date":1768483787903},"updatedAt":{"$$date":1768483787903}}
+{"name":"John Doe","phone":"0712345678","active":0,"_id":"nqAn9SX9iejCn62c","createdAt":{"$$date":1767213958191},"updatedAt":{"$$date":1767943762991}}
